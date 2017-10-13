@@ -105,7 +105,12 @@ Suis-je obligé de me servir de Lodelscript ?
 
 Non, il est possible d’utiliser directement PHP, mais Lodelscript est plus sûr et facilite la tâche du maquettiste.
 
-Est-ce qu'Openedition propose des formations utilisateurs pour Lodel ? Où postuler pour publier ma revue / collection Lodel sur Openedition ?
+Où postuler pour publier ma revue / collection Lodel sur Openedition ?
+----------------------------------------------------------------------
+
+https://www.openedition.org/10819
+
+Est-ce qu'Openedition propose des formations utilisateurs pour Lodel ?
 ----------------------------------------------------------------------
 
 <https://www.openedition.org/10837>
