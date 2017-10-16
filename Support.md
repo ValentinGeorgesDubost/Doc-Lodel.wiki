@@ -6,7 +6,7 @@ Faire une demande ou signaler un bug
 Mailing List
 ----------------
 
-<https://groupes.renater.fr/%E2%80%8Bsympa/%E2%80%8Binfo/%E2%80%8Blodel-users>
+<https://groupes.renater.fr/sympa/info/lodel-users>
 
 Contribuer
 -------------
