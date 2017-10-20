@@ -1,4 +1,4 @@
 Nous utilisons Lodel pour publier nos contenus sur [OpenEdition Journals](https://journals.openedition.org), [OpenEdition Books](https://books.openedition.org) et [Calenda](https://calenda.org).   
-Nos sites comprennent aussi des services qui ne sont pas produits par Lodel : entrepôt OAI, moteur de recherche, versions pdf et epubs des articles notamment. Ces fonctionnalités sont développées avec d'autres technologies. Vous ne les trouverez pas dans Lodel.  
+Nos sites comprennent aussi des services qui ne sont pas produits par Lodel : [entrepôt OAI](http://www.openedition.org/10914), [moteur de recherche](http://search.openedition.org/), versions pdf et epubs des articles notamment. Ces fonctionnalités sont développées avec d'autres technologies. Vous ne les trouverez pas dans Lodel.  
 
 Pour plus d'informations sur l'utilisation de Lodel sur nos platesformes OpenEdition, visitez le site  MaisonDesRevues(https://maisondesrevues.org) 
