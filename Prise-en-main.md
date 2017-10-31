@@ -8,5 +8,4 @@ Un premier site test de revue est aussi pré-installée, sur laquelle vous pouve
 Voir la [doc technique](https://doc-lodel.readthedocs.io/en/latest/installer%20lodel/)
 
 # Le back-office : administration d'une instance et gestion d'un site de revue 
-à créer à partir de http://lodel.org/700  
-créer un fichier MD par page du site Lodel.org et garder le même plan de doc
+voir la [Documentation Utilisateur](Documentation-utilisateur)
