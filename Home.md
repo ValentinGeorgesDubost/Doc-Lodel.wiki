@@ -1,43 +1,17 @@
 <img src="https://github.com/OpenEdition/lodel/blob/master/share/images/lodel_couleur.png" width="120">
 
-# Lodel en quelques mots  
-Lodel est un logiciel d’édition électronique simple d'utilisation et adaptable à des usages particuliers. Il appartient à la famille des gestionnaires de contenus (en anglais, Content management system, CMS) et s’est spécialisé dans l’édition de textes longs et complexes dans un environnement éditorial très structuré.
+Lodel en quelques mots  
+======================  
+Lodel est un logiciel d’édition électronique simple d'utilisation et adaptable à des usages particuliers. Il appartient à la famille des gestionnaires de contenus (en anglais, Content management system, CMS) et s’est spécialisé dans l’édition de textes longs et complexes dans un environnement éditorial très structuré. Lodel respecte les normes d'édition sur le Web (Dublin Core, RSS, OAI) et produit des documents XML s'appuyant sur un profil du standard TEI.  
 
-Lodel est particulièrement respectueux des conventions de l’édition scientifique, telles que les notes de bas de page, la structure du texte, les divers jeux de caractères correspondant à des langues non latines, les signes diacritiques, les petites capitales, les espaces insécables, etc.
-
-Les documents à publier peuvent être préparés dans un logiciel de traitement de texte (Word, OpenOffice.org) en local ou édités directement en ligne. Lodel utilise les styles de paragraphe (par exemple : titre, résumé, auteur) pour fabriquer automatiquement les sommaires et les index. La liste des styles supportés est extensible et configurable. Le modèle de document (Word ou OO) vous permet de styler vos documents issus de traitements de texte en accord avec le modèle éditorial fourni avec Lodel. La présentation des pages affichées est définie par des gabarits (templates) écrits dans le langage Lodelscript.
-
-Lodel a été conçu dans le contexte du développement du portail Revues.org. Conformément au principe d’appropriation, le logiciel permet par exemple à un secrétaire de rédaction de réaliser lui-même la mise en ligne de sa revue, comme il le fait pour le papier avec Xpress ou Indesign, sans pour autant devoir se transformer en informaticien.
-
-Lodel respecte les normes d'édition sur le Web (Dublin Core, RSS, OAI) et produit des documents XML.
-
-Qu'est-ce que Lodel ?
-=====================
-
-Lodel est un logiciel libre. 
-Il est développé à 99.9% par le Cléo qui produit les plateformes d'OpenEdition (dont Revues.org, OpenEdition Books, Calenda). Notre équipe est réduite et a beaucoup évolué ces dernières années.   
-Nous disposons de peu de temps pour répondre aux questions posées sur la liste.   
-Nous remercions au passage tous les abonnés qui prennent le temps de proposer des réponses.  
-Lodel est peu documenté.   
-Lire le code et les logs d'erreur est souvent la seule méthode pour résoudre les problèmes.  
-Pour lire les logs d'erreurs, il faut y avoir accès, ce qui n'est pas toujours le cas dans les hébergements mutualisés.
-Lodel n'est pas bien "packagé".   
-Nous l'utilisons au Cléo sous Debian, mais nous n'avons pas testé d'autres environnements d'installation.  
-Dans d'autres configurations, il est possible que des adaptations soient nécessaires.   
-Lodel existe depuis longtemps. La base de Lodel date de la première moitié des années 2000.   
-Il a évolué sur cette base. Il est daté, en particulier dans sa conception et dans certaines librairies utilisées (pear par exemple).   
-Le Cléo produit pour la plateforme Revues.org des sites de revues basés sur Lodel, mais le site revues.org comprend aussi des services qui ne sont pas produits par Lodel : entrepôt OAI, moteur de recherche, versions pdf et epubs des articles notamment.
-Ces fonctionnalités sont développées avec d'autres technologies. Vous ne les trouverez pas dans Lodel.   
-
-
-Donc pour résumer, la prise en main n'est pas simple et il faut disposer de compétences informatiques et de persévérance pour l'utiliser... 
+Lodel est un logiciel libre sous licence GPLv2 développé à 99% par le Cléo OpenEdition, peu documenté et avec un support minimum en dehors de son utilisation dans le cadre des plateformes d'OpenEdition.
 
 
 L'utilisation de Lodel pour l'édition électronique
 ==================================================
 
-Un outil d’édition électronique pour les éditeurs
--------------------------------------------------
+Un outil de publication de contenus scientifiques pour les éditeurs
+-------------------------------------------------------------------
 
 Lodel appartient à la famille des gestionnaires de contenus (en anglais, Content management system, CMS) et s’est spécialisé dans l’édition de textes longs et complexes, s’inscrivant dans un environnement éditorial très structuré.
 
@@ -54,8 +28,8 @@ Conformément au principe d’appropriation, le logiciel permet à un secrétair
 
 Lodel permet de publier en important des textes stylés sur un logiciel de traitement de texte ou issus d’un logiciel de PAO. Lodel utilise les styles de paragraphe (par exemple : titre, résumé, auteur) pour fabriquer automatiquement les sommaires et les index. La liste des styles supportés est extensible et configurable.
 
-Un logiciel adapté aux besoins scientifiques
---------------------------------------------
+Un logiciel adapté aux besoins de l'édition scientifique
+--------------------------------------------------------
 
 Lodel est particulièrement respectueux des conventions de l’édition scientifique, telles que les notes de bas de page, la structure du texte, les divers jeux de caractères correspondant à des langues non latines, les signes diacritiques, les petites capitales, les espaces insécables, etc.
 
