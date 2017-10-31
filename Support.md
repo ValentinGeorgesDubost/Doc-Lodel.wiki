@@ -23,8 +23,7 @@ Pour résumer, la prise en main n'est pas simple et il faut disposer de compéte
 
 Contribuer
 -------------
-Le code est partagé sous licence GPLv2 sur GitHub mais notre équipe est réduite et a beaucoup évolué ces dernières années.
-Nous disposons de peu de temps pour répondre aux questions posées.  
+Le code est partagé sous licence GPLv2 sur GitHub mais nous disposons de peu de temps pour répondre à des questions.  
 Lodel est peu documenté. Lire le code et les logs d'erreur est souvent la seule méthode pour résoudre les problèmes.
 Pour lire les logs d'erreurs, il faut y avoir accès, ce qui n'est pas toujours le cas dans les hébergements mutualisés.
 Lodel n'est pas bien "packagé".  
