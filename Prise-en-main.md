@@ -1,20 +1,10 @@
-Installation
-------------
+Lodel pré-installé
+------------------
 
-Notez qu'une version pré-installée de Lodel (et OTX, l’application de conversion Word/Office vers XML/TEI) en tant qu’image de machine virtuelle linux Debian est téléchargeable à l’adresse : <http://lodel.org/downloads/vms/2017/>
+Le plus simple pour essayer le logiciel est de partir de la version pré-installée de Lodel (avec OTX, l’application de conversion Word/Office vers XML/TEI) en tant qu’image de machine virtuelle linux Debian est téléchargeable à l’adresse : <http://lodel.org/downloads/vms/2017/>  
+Lodel est publié avec un Modèle Editorial et un template de site de revue scientifique.
+Un premier site test de revue est aussi pré-installée, sur laquelle vous pouvez ensuite publier des articles et des numéros de revue.    
 
-Pré-requis:
-
-Serveur HTTP (nginx, apache) avec PHP
-Serveur MySQL/MariaDb
-pour être utilisé avec OTX, il faut une valeur de max_allowed_packet et key_buffer très grande (16 M)
-
-Marche à suivre:
-----------------
-
-- Cloner de préférence la dernière version tagguée.
-- Faire pointer le virtual host sur la racine de l'installation lodel.
-- L'utilisateur du serveur HTTP doit avoir les droits de lecture sur tous les fichiers.
-- Créer une base de donnée et un utilisateur ayant les droits de modification sur cette base.
-- Aller à l'adresse configurée avec un navigateur web, suivre les instructions. Il faudra donner temporairement les droits d'écriture sur le dossier d'une instance de site.
-- Vérifer qu'à l'intérieur du dossier d'un site l'utilisateur du serveur HTTP a bien les droits d'écriture sur les dossiers: upload, docannexe, docannexe/file, docannexe/image, lodel/sources, lodel/icons
+installation complète
+---------------------
+Voir la [doc technique](https://doc-lodel.readthedocs.io/en/latest/installer%20lodel/)
