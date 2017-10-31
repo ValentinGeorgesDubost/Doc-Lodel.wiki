@@ -1,7 +1,7 @@
 Licence
 =======
 GNU GENERAL PUBLIC LICENSE
-https://github.com/OpenEdition/lodel/blob/master/COPYRIGHT
+https://github.com/OpenEdition/lodel/blob/master/COPYING
 
 
 Crédits
