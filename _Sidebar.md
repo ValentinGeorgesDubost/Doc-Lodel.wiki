@@ -1,5 +1,5 @@
-- [EN Home](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/EN-Home>)
 - [Home](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki>)
+- [EN Home](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/EN-Home>)
 - [Prise en main](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Prise-en-main>)
 - [Documentation technique](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Documentation-technique>)
 - [Documentation utilisateur](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Documentation-utilisateur>)
