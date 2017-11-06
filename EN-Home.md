@@ -10,18 +10,14 @@ The technical doc is to be found here: https://github.com/​OpenEdition/​lode
 
 You can install and test a preinstalled Virtual Machine: http://lodel.org/​downloads/​vms/​
 
-The TEI XML schema for OpenEdition is here : http://lodel.org/​ns/​
-
-The documentation for Open Edition formats are here :
-for the XML/TEI schema : https://github.com/​OpenEdition/​tei.openedition 
-for the METS schema : https://github.com/​OpenEdition/​mets.openedition 
-for the Word template : https://github.com/​OpenEdition/​msword.openedition
+The TEI XML schema for OpenEdition is here : http://doc-lodel.readthedocs.io/en/latest/index.html
 
 Usage of Lodel in the context of the OpenEdition platform for humanities review publishing is described here http://maisondesrevues.org/​.
 
 Contact : lodel_at_ lodel.org
 
-Lodel in a nutshell…
+Lodel in a nutshell
+-------------------
 
 Lodel is a web publishing system, configurable for specific needs. Lodel is installed on a (PHP) web server like many CMS, and used remotely with a web browser. It enables to collaborative and remote work (office, home, with distant teams).
 
