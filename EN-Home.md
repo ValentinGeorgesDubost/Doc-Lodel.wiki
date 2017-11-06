@@ -8,7 +8,7 @@ The user documentation is in French and has not been updated Version 0.9 .
 
 The technical doc is to be found here: https://github.com/​OpenEdition/​lodel/​wiki
 
-You can install and test a preinstalled Virtual Machine: http://lodel.org/​downloads/​vms/​
+You can install and test a preinstalled Virtual Machine: http://lodel.org/downloads/vms/  
 
 The TEI XML schema for OpenEdition is here : http://doc-lodel.readthedocs.io/en/latest/index.html
 
