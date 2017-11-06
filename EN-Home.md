@@ -1,4 +1,4 @@
-This wikipage presents Lodel, an open source software (GPLv2) developped by le Cléo.
+This wikipage presents Lodel, an open source software (GPLv2) developped by OpenEdition.
 
 Code is here : https://github.com/​OpenEdition/​lodel/​
 
