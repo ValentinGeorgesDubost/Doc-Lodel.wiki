@@ -7,3 +7,4 @@
 - [Support](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Support>)
 - [Licence et crédits](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Licence-et-Cr%C3%A9dits>)
 - [F.A.Q](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/F.A.Q>)
+- [Exemples de sites propulsés par Lodel](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Exemples-de-sites-propuls%C3%A9s-par-Lodel>)
