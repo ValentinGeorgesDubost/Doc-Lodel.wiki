@@ -6,5 +6,5 @@
 - [Lodel pour Openedition](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Lodel-pour-Openedition>)
 - [F.A.Q](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/F.A.Q>)
 - [Support](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Support>)
-## - [Exemples de sites propulsés par Lodel](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Exemples-de-sites-propuls%C3%A9s-par-Lodel>)
+### - [Exemples de sites propulsés par Lodel](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Exemples-de-sites-propuls%C3%A9s-par-Lodel>)
 - [Licence et crédits](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Licence-et-Cr%C3%A9dits>)
