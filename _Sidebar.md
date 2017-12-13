@@ -8,7 +8,7 @@
 - [Support](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Support>)
 - [Exemples de sites propulsés par Lodel](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Exemples-de-sites-propuls%C3%A9s-par-Lodel>)
 - [Licence et crédits](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Licence-et-Cr%C3%A9dits>)
-### [Historique des releases de Lodel depuis juin 2007]
+### Historique des releases de Lodel depuis juin 2007
 - [Release note de Lodel 0.8](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Release-note-de-Lodel-0.8>)
 - [Release note de Lodel 0.8.1](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Release-note-de-Lodel-0.8.1>)
 - [Release note de Lodel 0.8.2](<https://github.com/ValentinGeorgesDubost/Doc-Lodel/wiki/Release-note-de-Lodel-0.8.2>)
