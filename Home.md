@@ -15,7 +15,7 @@ Un outil de publication de contenus scientifiques pour les éditeurs
 
 Lodel appartient à la famille des gestionnaires de contenus (en anglais, Content management system, CMS) et s’est spécialisé dans l’édition de textes longs et complexes, s’inscrivant dans un environnement éditorial très structuré.
 
-Lodel a été conçu en 2000 dans le contexte du développement du portail Revues.org, plateforme de revues en sciences humaines et sociales. Il continue d'être utilisé et développé par le Cléo/OpenEdition pour la mise en ligne de numéros de revue et de livres sur les plateformes Revues.org et OpenEditionBooks. Il a connu plusieurs mises à jour majeures. La version actuellement en vigueur est Lodel 1.0.
+Lodel a été conçu en 2000 dans le contexte du développement du portail OpenEdition Journals, plateforme de revues en sciences humaines et sociales. Il continue d'être utilisé et développé par le Cléo/OpenEdition pour la mise en ligne de numéros de revue et de livres sur les plateformes OpenEdition Journals et OpenEditionBooks. Il a connu plusieurs mises à jour majeures. La version actuellement en vigueur est Lodel 1.0.
 
 Lodel produit des documents XML. Il est conforme aux règles en vigueur dans la profession, notamment en ce qui concerne le respect des standards du W3C et des autres normes d’interopérabilité (Dublin Core, RSS, OAI).
 
