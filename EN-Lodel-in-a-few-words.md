@@ -2,9 +2,9 @@ This wikipage presents Lodel, an open source software (GPLv2) developped by Open
 
 Code is here : https://github.com/​OpenEdition/​lodel/​
 
-Previous version are archived here : SourceSup.
+Previous version are archived here : [SourceSup](https://sourcesup.renater.fr/frs/?group_id=193).
 
-The user documentation is in French and has not been updated Version 0.9 .
+The user documentation is in French and has not been updated since Version 0.9 .
 
 The technical doc is to be found here: https://github.com/​OpenEdition/​lodel/​wiki
 
