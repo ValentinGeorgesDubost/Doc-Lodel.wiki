@@ -11,12 +11,12 @@ Mailing List
 Installer et Utiliser  
 ---------------------  
 Lodel est un logiciel libre. 
-Il est développé à 99.9% par le Cléo qui produit les plateformes d'OpenEdition (dont Revues.org, OpenEdition Books, Calenda). Notre équipe est réduite et a beaucoup évolué ces dernières années.   
+Il est développé à 99.9% par le Cléo qui produit les plateformes d'OpenEdition (dont OpenEdition Journals, OpenEdition Books, Calenda). Notre équipe est réduite et a beaucoup évolué ces dernières années.   
 Nous disposons de peu de temps pour répondre aux questions posées sur la liste.   
 Nous remercions au passage tous les abonnés qui prennent le temps de proposer des réponses.  
 Lodel est peu documenté.   
 Dans d'autres configurations que celles que nous utilisons (Linux Debian), il est possible que des adaptations soient nécessaires.    
-Le Cléo produit pour la plateforme Revues.org des sites de revues basés sur Lodel, mais le site revues.org comprend aussi des services qui ne sont pas produits par Lodel : entrepôt OAI, moteur de recherche, versions pdf et epubs des articles notamment.
+Le Cléo produit pour la plateforme OpenEdition Journals des sites de revues basés sur Lodel, mais le site OpenEdition Journals comprend aussi des services qui ne sont pas produits par Lodel : entrepôt OAI, moteur de recherche, versions pdf et epubs des articles notamment.
 Ces fonctionnalités sont développées avec d'autres technologies. Vous ne les trouverez pas dans Lodel.   
 
 Pour résumer, la prise en main n'est pas simple et il faut disposer de compétences informatiques et de persévérance pour l'utiliser... 
