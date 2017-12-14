@@ -1,19 +1,19 @@
-http://brussels.revues.org/
+http://journals.openedition.org/brussels/
 
-http://aldebaran.revues.org/
+http://journals.openedition.org/aldebaran/
 
-http://terrain.revues.org/
+http://journals.openedition.org/terrain/
 
-http://chs.revues.org/
+http://journals.openedition.org/chs/
 
-http://gradhiva.revues.org/
+http://journals.openedition.org/gradhiva/
 
-http://vertigo.revues.org/
+http://journals.openedition.org/vertigo/
 
-http://philosophique.revues.org/
+http://journals.openedition.org/philosophique/
 
-http://critiquedart.revues.org/
+http://journals.openedition.org/critiquedart/
 
-http://hommesmigrations.revues.org/
+http://journals.openedition.org/hommesmigrations/
 
-http://marges.revues.org/
+http://journals.openedition.org/marges/
