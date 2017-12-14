@@ -33,7 +33,7 @@ Pour les revues utilisant Lodel, la personnalisation de l’édition permise par
 A qui s’adresse Lodel ?
 -----------------------
 
-Lodel a d’abord été créé pour répondre à des besoins d’édition électronique en sciences humaines et sociales pour la fédération de revues scientifiques Revues.org.
+Lodel a d’abord été créé pour répondre à des besoins d’édition électronique en sciences humaines et sociales pour la fédération de revues scientifiques OpenEdition Journals.
 Ce logiciel est donc particulièrement adapté à la publication de documents longs, complexes, fortement structurés (plusieurs niveaux de titres, blocs de citations), et permet de gérer efficacement notes de bas de page, tableaux, illustrations, des mises en forme locales (petites capitales, lettrines)…
 Mais la grande souplesse de Lodel, et ses très nombreuses possibilités de personnalisation, permettent au logiciel d’être utilisé dans des situations très diverses : revues, bases de documents, sites événementiels et même…blogs !
 Par ailleurs, son installation est très simple, et l’utilisation de configurations livrées avec le logiciel (modèle éditorial, maquette) permettent d’utiliser le logiciel sans connaissance informatique poussée.
@@ -78,7 +78,7 @@ Vous pouvez ainsi mettre en ligne avec Lodel des textes, mais aussi des galeries
 Est-on obligé de créer son propre modèle éditorial (ME) ?
 ---------------------------------------------------------
 
-Il n’est pas recommandé de commencer à utiliser Lodel sans aucun Modèle éditorial prédéfini. L’équipe de Lodel.org met à votre disposition un ME Revues.org dédié à la publication structurée de textes longs. Si vous créez un ME dédié à un usage particulier, merci de le mettre à disposition du reste de la communauté pour permettre à d’autres utilisateurs de l’utiliser.
+Il n’est pas recommandé de commencer à utiliser Lodel sans aucun Modèle éditorial prédéfini. L’équipe de Lodel.org met à votre disposition un ME OpenEdition Journals dédié à la publication structurée de textes longs. Si vous créez un ME dédié à un usage particulier, merci de le mettre à disposition du reste de la communauté pour permettre à d’autres utilisateurs de l’utiliser.
 
 Dispose t'on de maquettes prédéfinies ?
 --------------------------------------------------------------------------------------------------
