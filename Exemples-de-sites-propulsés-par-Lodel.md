@@ -2,9 +2,13 @@ http://revel.unice.fr/
 
 http://www.hybrid.univ-paris8.fr/lodel/
 
+https://revuesshs.u-bourgogne.fr/individu&nation/
+
 http://popups.ulg.ac.be/
 
 http://demo.edinum.org/
+
+Sites OpenEdition:  
 
 http://journals.openedition.org/brussels/
 
@@ -12,13 +16,7 @@ http://journals.openedition.org/aldebaran/
 
 http://journals.openedition.org/terrain/
 
-http://journals.openedition.org/chs/
-
-http://journals.openedition.org/gradhiva/
-
 http://journals.openedition.org/vertigo/
-
-http://journals.openedition.org/philosophique/
 
 http://journals.openedition.org/critiquedart/
 
