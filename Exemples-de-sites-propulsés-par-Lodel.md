@@ -2,6 +2,8 @@ http://revel.unice.fr/
 
 http://shakespeare.edel.univ-poitiers.fr/index.php?id=990
 
+http://revues.mshparisnord.org/filigrane/
+
 http://www.hybrid.univ-paris8.fr/lodel/
 
 https://revuesshs.u-bourgogne.fr/individu&nation/
