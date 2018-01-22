@@ -10,6 +10,8 @@ https://revuesshs.u-bourgogne.fr/individu&nation/
 
 http://popups.ulg.ac.be/
 
+http://frenchjournalformediaresearch.com/
+
 http://demo.edinum.org/
 
 Sites OpenEdition:  
