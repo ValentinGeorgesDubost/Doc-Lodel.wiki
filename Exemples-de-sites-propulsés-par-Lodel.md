@@ -1,3 +1,5 @@
+https://revues.univ-lyon3.fr/
+
 https://focales.univ-st-etienne.fr/
 
 http://revel.unice.fr/
