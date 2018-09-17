@@ -8,6 +8,14 @@ http://shakespeare.edel.univ-poitiers.fr/index.php?id=990
 
 http://revues.mshparisnord.org/filigrane/
 
+http://epublications.unilim.fr/index.html
+
+http://tempszero.contemporain.info/
+
+https://www.mshparisnord.fr/publication/revues/
+
+http://09.edel.univ-poitiers.fr/
+
 http://www.hybrid.univ-paris8.fr/lodel/
 
 https://revuesshs.u-bourgogne.fr/individu&nation/
